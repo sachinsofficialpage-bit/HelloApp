@@ -1,12 +1,18 @@
 package org.example;
 
 public class Main {
+
     public static void main(String[] args) {
 
-        System.out.println("Main class running...");
+        // Default name
+        String name = "World";
 
-        HelloWorld2 obj = new HelloWorld2();
+        // Check if argument is provided
+        if (args.length > 0) {
+            name = args[0];
+        }
 
-        obj.greet("Sachin");   // you can change name here
+        // Print message
+        System.out.println("Hello, " + name + "!");
     }
 }
