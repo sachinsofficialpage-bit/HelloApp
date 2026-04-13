@@ -1,18 +1,23 @@
 package org.example;
 
-public class Helloworld3 {
 
+
+public class Helloworld4 {
     public static void main(String[] args) {
 
-        // Default name
-        String name = "World";
-
-        // Check if argument is given
-        if (args.length > 0) {
-            name = args[0];
+        // If no arguments
+        if (args.length == 0) {
+            System.out.println("Hello! No arguments provided.");
         }
+        else {
+            System.out.print("Hello ");
 
-        System.out.println("Hello, " + name + "!");
+            // Print all arguments
+            for (int i = 0; i < args.length; i++) {
+                System.out.print(args[i] + " ");
+            }
+
+            System.out.println();
+        }
     }
-
 }
